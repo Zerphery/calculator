@@ -1,0 +1,19 @@
+button{
+    flex-grow: 1;
+    font-size: 30px;
+}
+div{
+    flex-grow: 1;
+    display: flex;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+}
+.numbers{
+    display: flex;
+    flex-grow: 3;
+    flex-direction: column;
+}
