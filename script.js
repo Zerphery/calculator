@@ -21,22 +21,25 @@ operators.addEventListener("click",(event)=>{
     if(oper!="null"){
         switch(oper){
             case "+":
-                num1=parseInt(num1)+parseInt(num2);
+                num1=parseFloat(num1)+parseFloat(num2);
                 break;
             case "-":
-                num1=parseInt(num1)-parseInt(num2);
+                num1=parseFloat(num1)-parseFloat(num2);
                 break;
             case "*":
-                num1=parseInt(num1)*parseInt(num2);
+                num1=parseFloat(num1)*parseFloat(num2);
                 break;
             case "/":
-                num1=parseInt(num1)/parseInt(num2);
-                if(parseInt(num2)==0){
+                num1=parseFloat(num1)/parseFloat(num2);
+                if(parseFloat(num2)==0){
                     display.textContent="Error";
                     num1="0";
                     num2="0";
                     oper="null";
                 }
+                break;
+            case "=":
+                num1=parseFloat(display.textContent);
                 break;
         }
         if(display.textContent!="Error"){
@@ -73,7 +76,9 @@ equal.addEventListener("click",(event)=>{
     }
     if(display.textContent!="Error"){
         display.textContent=num1;
+        num1="0";
         num2="0";
+        oper="=";
     }
 });
 const clear=document.querySelector("#clear");
